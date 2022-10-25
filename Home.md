@@ -32,7 +32,9 @@ The AGRIF_FixedGrids.in file contains the information about the position of the 
 
 `
 1
+
 220 1073 350 1245 3 3 3
+
 0
 
 `
