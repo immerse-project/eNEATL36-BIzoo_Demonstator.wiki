@@ -47,7 +47,8 @@ To run the tool with agrif, you should have one namelist per grid: in our case, 
  
  - *Then, you need to update some parameters of the namelist. One of the most important is nn_bathy=2 if you want the bathymetry to be generated from an external bathymetry dataset such as emodnet, nn_bathy=1 if you already have the bathymetry file on the nest grid and nn_bathy=3 otherwise. In our case, with emodnet:*
  
- 
+***
+
     ln_read_cfg = .false.   !  Read from a domain_cfg file
     nn_bathy    =    2      ! = 0 compute analyticaly
                            ! = 1 read the bathymetry file
@@ -58,6 +59,7 @@ To run the tool with agrif, you should have one namelist per grid: in our case, 
     cn_lon = 'lon' ! Name of longitude in cn_topo
     cn_lat = 'lat' ! Name of latitude in cn_topo
 
+***
  
 - finally, run the domain cfg tool (a script is available here :https://github.com/immerse-project/eNEATL36-BIzoo_Demonstator/blob/main/SCRIPTS/DOMAINcfg/run_domain_cfg_eNEATL36_AGRIF_emodNET2018_finaldomain_corrected_with_FES2014.sub)
 
