@@ -30,9 +30,11 @@ NEMO4.X versions now need a file domain_cfg.nc that contains the coordinates of 
 The AGRIF_FixedGrids.in file contains the information about the position of the nest in the parent grid. The file should contain at least three lines (for 1 zoom, and more if there is several nests) such as (for the BIZoo nest) :
 
 
-`1
+`
+1
 220 1073 350 1245 3 3 3
 0
+
 `
 
 The first line indicates the number of zooms (1). The second line contains the starting and ending indices in both directions on the root grid (imin=220 imax=1073 jmin=350 jmax=1245) followed by the space and time refinement factors (3 3 3). The last line is the number of child grid nested in the refined region (0). A more complex example with telescoping grids can be found below and in the AGRIF_DEMO reference configuration directory.
