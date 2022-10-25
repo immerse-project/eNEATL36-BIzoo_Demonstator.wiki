@@ -94,7 +94,7 @@ Nb: depending on the bathymetry source, one might want to also add the tidal amp
 
 - *Run the domaincfg tool once again while reading the new bathymetry file created at last step, with the following parameters:*
 
-
+`
     ln_read_cfg = .false.   !  Read from a domain_cfg file
     nn_bathy    =    1      ! = 0 compute analyticaly
                            ! = 1 read the bathymetry file
@@ -105,7 +105,7 @@ Nb: depending on the bathymetry source, one might want to also add the tidal amp
     cn_lon = 'lon' ! Name of longitude in cn_topo
     cn_lat = 'lat' ! Name of latitude in cn_topo
 
-    
+` 
 
  
 At this step, you will have created both parent and child coordinate files domain_cfg.nc and 1_domain_cfg.nc respectively. 
