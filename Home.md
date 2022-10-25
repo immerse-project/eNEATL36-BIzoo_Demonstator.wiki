@@ -73,7 +73,7 @@ External dataset bathymetry is interpolated on the nest grid with a classic bili
 
 - *The tool is not maintained anymore but remains useful. It requires the data to be formatted a certain way to work. The script SCRIPT HERE is meant to create the coordinate file and the bathymetry file which are needed by BMG from the DOMAINCFG* 
 
-`./make_domaincfg_compatible_BMG.sh DOMAIN_CFG_FILE_NAME OUT_COORD_FILE_NAME OUT_BATHY_FILE_NAME`
+    ./make_domaincfg_compatible_BMG.sh DOMAIN_CFG_FILE_NAME OUT_COORD_FILE_NAME OUT_BATHY_FILE_NAME    
 
 - *Download a .line coastline file, you can find the GSHHG coastline file here : =======PATH_COASTLINES=======
 
@@ -95,15 +95,17 @@ Nb: depending on the bathymetry source, one might want to also add the tidal amp
 - *Run the domaincfg tool once again while reading the new bathymetry file created at last step, with the following parameters:*
 
      
+ 
     ln_read_cfg = .false.   !  Read from a domain_cfg file
-    nn_bathy    =    2      ! = 0 compute analyticaly
-                            ! = 1 read the bathymetry file
-                            ! = 2 compute from external bathymetry (should be on a regular grid)
-                            ! = 3 compute from parent (if "key_agrif")
-    cn_topo = 'OUT_BATHY_FILE_NAME' ! Name of the bathymetry file 
-    cn_bath = 'Bathymetry'
-    cn_lon = 'glamt'
-    cn_lat = 'gphit'
+    nn_bathy    =    1      ! = 0 compute analyticaly
+                           ! = 1 read the bathymetry file
+                           ! = 2 compute from external bathymetry (should be on a regular grid)
+                           ! = 3 compute from parent (if "key_agrif")
+    cn_topo = 'emodNET_2018.nc' ! Name of the bathymetry file 
+    cn_bath = 'bathymetry' ! Name of the bathymetry variable in cn_topo
+    cn_lon = 'lon' ! Name of longitude in cn_topo
+    cn_lat = 'lat' ! Name of latitude in cn_topo
+
     
 
  
