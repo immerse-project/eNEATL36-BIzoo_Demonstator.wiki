@@ -31,11 +31,11 @@ NEMO4.X versions now need a file domain_cfg.nc that contains the coordinates of 
 
 
 The AGRIF_FixedGrids.in file contains the information about the position of the nest in the parent grid. The file should contain at least three lines (for 1 zoom, and more if there is several nests) such as (for the BIZoo nest) :
-
+```
     1
     220 1073 350 1245 3 3 3
     0
-
+```
 The first line indicates the number of zooms (1). The second line contains the starting and ending indices in both directions on the root grid (imin=220 imax=1073 jmin=350 jmax=1245) followed by the space and time refinement factors (3 3 3). The last line is the number of child grid nested in the refined region (0). A more complex example with telescoping grids can be found below and in the AGRIF_DEMO reference configuration directory.
 
 ***
@@ -49,7 +49,7 @@ To run the tool with agrif, you should have one namelist per grid: in our case, 
  - *To do this, a tool is available "SHOW WHERE" : make_namelist.py, the tool creates both namelists.*
  
  - *Then, you need to update some parameters of the namelist. One of the most important is nn_bathy=2 if you want the bathymetry to be generated from an external bathymetry dataset such as emodnet, nn_bathy=1 if you already have the bathymetry file on the nest grid and nn_bathy=3 otherwise. In our case, with emodnet:*
- 
+``` 
     ln_read_cfg = .false.   !  Read from a domain_cfg file
     nn_bathy    =    2      ! = 0 compute analyticaly
                            ! = 1 read the bathymetry file
@@ -59,7 +59,7 @@ To run the tool with agrif, you should have one namelist per grid: in our case, 
     cn_bath = 'bathymetry' ! Name of the bathymetry variable in cn_topo
     cn_lon = 'lon' ! Name of longitude in cn_topo
     cn_lat = 'lat' ! Name of latitude in cn_topo
-
+```
 - finally, run the domain cfg tool (a script is available here :https://github.com/immerse-project/eNEATL36-BIzoo_Demonstator/blob/main/SCRIPTS/DOMAINcfg/run_domain_cfg_eNEATL36_AGRIF_emodNET2018_finaldomain_corrected_with_FES2014.sub)
 
 ***
@@ -69,17 +69,17 @@ External dataset bathymetry is interpolated on the nest grid with a classic bili
 
 - *Download bmg tool, or load bmg module on mercator px:*
 
-`module load bmg/bmg-5.0 `
+```module load bmg/bmg-5.0 ```
 
 - *The tool is not maintained anymore but remains useful. It requires the data to be formatted a certain way to work. The script SCRIPT HERE is meant to create the coordinate file and the bathymetry file which are needed by BMG from the DOMAINCFG* 
 
-`./make_domaincfg_compatible_BMG.sh DOMAIN_CFG_FILE_NAME OUT_COORD_FILE_NAME OUT_BATHY_FILE_NAME`    
+```./make_domaincfg_compatible_BMG.sh DOMAIN_CFG_FILE_NAME OUT_COORD_FILE_NAME OUT_BATHY_FILE_NAME```    
 
 - *Download a .line coastline file, you can find the GSHHG coastline file here : =======PATH_COASTLINES=======
 
 - *Then run CheckBMG*
 
-`CheckBMG`
+```CheckBMG```
 
 - *Go to 'files', then 'open files'. Select 'NEMO' as 'grid file format'. Then select the file OUT_COORD_FILE_NAME for the NEMO coordinates files, and OUT_BATHY_FILE_NAME for the bathymetry, and the .line file as coastline file.*
 
