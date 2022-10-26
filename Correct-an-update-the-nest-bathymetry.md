@@ -4,7 +4,9 @@ External dataset bathymetry is interpolated on the nest grid with a classic bili
 
 <p align="center"> <img src="https://user-images.githubusercontent.com/95470921/198035552-9a65a64c-9556-49ed-9399-b12b06080fce.jpg" width="300"> </p>
 
-<p align="center"> Bathymetry in the bay of mont Saint Michel, before (top) and after (bottom) update </p>
+<p align="center"> 
+*Bathymetry in the bay of mont Saint Michel, before (top) and after (bottom) update*
+ </p>
 
 
 
