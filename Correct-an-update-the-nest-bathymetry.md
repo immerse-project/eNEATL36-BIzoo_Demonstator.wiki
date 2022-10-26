@@ -2,12 +2,11 @@
 
 External dataset bathymetry is interpolated on the nest grid with a classic bilinear interpolation. Thus, mismatches with the coastlines can occur. In order to refine the coaslines, you can download the BMG tool from IFREMER (https://mars3d.ifremer.fr/Les-outils/BathyMeshGridTOOLS) which is very useful to refine the bathymetry. 
 
-| <img src="https://user-images.githubusercontent.com/95470921/198033011-3b811733-e133-4149-b6f1-0315b716d745.png" width="600"> | 
-|:--:| 
-| *Bathymetry in the bay of mont Saint Michel, before (top) and after (bottom) update* |
+| <p align="center"> <img src="https://user-images.githubusercontent.com/95470921/198035552-9a65a64c-9556-49ed-9399-b12b06080fce.jpg" width="600"> </p>| 
+|<p align="center">:--:</p>| 
+| <p align="center">*Bathymetry in the bay of mont Saint Michel, before (top) and after (bottom) update*</p> |
 
 - *Download bmg tool, or load bmg module on mercator px:*
-
 
 ```module load bmg/bmg-5.0 ```
 
@@ -18,6 +17,7 @@ External dataset bathymetry is interpolated on the nest grid with a classic bili
 - *Download a coastline file, of untar the GSHHG coastline file here : https://github.com/immerse-project/eNEATL36-BIzoo_Demonstator/tree/main/SCRIPTS/TOOLS/BATHY/INPUT_BMG
 
 - *Then run CheckBMG*
+
 
 ```CheckBMG```
 
