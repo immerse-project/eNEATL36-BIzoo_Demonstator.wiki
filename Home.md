@@ -75,7 +75,7 @@ External dataset bathymetry is interpolated on the nest grid with a classic bili
 
 ```./make_domaincfg_compatible_BMG.sh DOMAIN_CFG_FILE_NAME OUT_COORD_FILE_NAME OUT_BATHY_FILE_NAME```    
 
-- *Download a .line coastline file, you can find the GSHHG coastline file here : =======PATH_COASTLINES=======
+- *Download a coastline file, of untar the GSHHG coastline file here : https://github.com/immerse-project/eNEATL36-BIzoo_Demonstator/tree/main/SCRIPTS/TOOLS/BATHY/INPUT_BMG
 
 - *Then run CheckBMG*
 
