@@ -11,11 +11,5 @@ Welcome to the eNEATL36-BIzoo_Demonstator wiki!
 - See also the AGRIF user guide for NEMO4.X versions:
 https://sites.nemo-ocean.io/user-guide/zooms.html
 
-- To perform a nested simulation, several input files are needed. Some are:
-    - specific to parent: the boundary and tidal forcing files. 
-    - specific to the child : the AGRIF_FixedGrids.in file (see sec. 2)
-    - different for the parent and the child configurations (but are needed in both): the namelists, the coordinate files (domain_cfg.nc), the runoffs and the atmospheric weights.
-    - identical for both parent & child configurations: the atmospheric forcings.
-- Page 2 & 3: explains the creation of the AGRIF_FixedGrids.in file and of the coordinate files
-- Page 4 explains the creation of the runoffs
+
 
